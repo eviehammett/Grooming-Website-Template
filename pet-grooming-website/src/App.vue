@@ -1,7 +1,9 @@
 <template>
-  <div>
+  <div class="d-flex flex-column min-vh-100">
     <AppNavbar />
-    <router-view />
+    <main class="flex-fill">
+      <router-view />
+    </main>
     <AppFooter />
   </div>
 </template>
